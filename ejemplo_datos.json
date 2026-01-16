@@ -1,0 +1,41 @@
+{
+  "numero_acta": "#001-2026",
+  "fecha": "16 de enero de 2026",
+  "lugar": "Bogotá, D.C.",
+  "rector_saliente": "Pbro. Juan Pérez",
+  "rector_entrante": "Pbro. Carlos Rodríguez",
+  "institucion": "Seminario Mayor San José",
+  "ubicacion_institucion": "Calle 100 #15-20, Bogotá",
+  "documentos_escritos": [
+    "Libro de Actas de Consejo",
+    "Carpeta de Admisiones 2025",
+    "Archivo Histórico de Rectores"
+  ],
+  "documentos_virtuales": [
+    "Disco Duro Externo 2TB (Backup)",
+    "Acceso a Google Drive Institucional",
+    "Base de datos de Seminaristas (Excel)"
+  ],
+  "sellos": [
+    "Sello Seco de Rectoría",
+    "Sello de Caucho Institucional"
+  ],
+  "circunscripciones": [
+    "Diócesis de Fontibón - Contacto: Mons. X",
+    "Arquidiócesis de Bogotá - Contacto: Cancillería"
+  ],
+  "organizacion_interna": [
+    "Reglamento de Convivencia actualizado",
+    "Plan de Formación 2026",
+    "Cronograma de Actividades Académicas"
+  ],
+  "direccion_espiritual": "Coordinada por el Pbro. Alberto Gómez. Se entregan fichas de seguimiento confidenciales.",
+  "acompanamiento_psicologico": "Servicio prestado por la Dra. María López. Informes mensuales en carpeta física.",
+  "fondo_economico": "Saldo en caja menor: $500.000. Cuenta bancaria institucional con firmas actualizadas.",
+  "vehiculo": "Camioneta Toyota Hilux (Placas ABC-123), 2 juegos de llaves, SOAT vigente.",
+  "otros_activos": [
+    "Celular Corporativo iPhone 13",
+    "Video Beam Epson",
+    "Computador Portátil Dell Latitude"
+  ]
+}
